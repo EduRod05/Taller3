@@ -1,0 +1,20 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #10141f; color: #e6e9f2; }
+header { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; padding: 1rem; background: #1a2033; }
+header h1 { margin: 0; margin-right: auto; font-size: 1.3rem; }
+a { color: #7cc7ff; }
+main { display: grid; grid-template-columns: minmax(260px, 340px) 1fr; gap: 1rem; padding: 1rem; }
+@media (max-width: 700px) { main { grid-template-columns: 1fr; } }
+form, li { background: #1a2033; border: 1px solid #2c3552; border-radius: 8px; padding: 1rem; }
+form { display: flex; flex-direction: column; gap: .7rem; align-self: start; }
+form h2 { margin: 0; font-size: 1.1rem; }
+form > label { display: flex; flex-direction: column; gap: .25rem; }
+input, textarea, select, button { font: inherit; padding: .4rem; border-radius: 5px; border: 1px solid #3a4568; background: #10141f; color: inherit; }
+button { cursor: pointer; background: #2557a7; }
+button.danger { background: #8f2d3b; }
+.filters { display: flex; flex-wrap: wrap; gap: 1rem; }
+ul { list-style: none; padding: 0; display: grid; gap: .8rem; }
+li h3 { margin: 0 0 .4rem; }
+li small { color: #9aa5c4; }
+li button { margin: .6rem .5rem 0 0; }
+#message.error { color: #ff8d97; }
